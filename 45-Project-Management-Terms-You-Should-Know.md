@@ -14,13 +14,7 @@ Stakeholders are very important in project management, thus stakeholder is one o
 One of the key terms of project management is its work plan. A work plan is an outline of a group of goals with the help of which project team can reach those goals. The aim of the project work plan is to promote efficiently, systematized and completion of the project according to budget, schedule, and requirements. It presents all the tasks involved in a project, who is responsible for each task and when these tasks will be completed. It includes the job scope, work product definition, task sequencing, budget, schedule etc.
 
 5. Baseline
-The baseline is one of the most popular project management terms among project managers. A baseline is used to measure the performance of the project. There are three baselines in project management. These are: 
-
-Schedule baseline
-Cost baseline
-Scope baseline
-
-The combination of these three is considered as complete performance measurement baseline.
+The baseline is one of the most popular project management terms among project managers. A baseline is used to measure the performance of the project. There are three baselines in project management: Schedule baseline, Cost baseline, Scope baseline
 
 6. Triple Constraint
 All the projects are brought about under some constraints. Triple constraint is a four components group (time, scope, cost and quality of the product) represented by a triangle with time, scope and cost at corner side and quality at the central theme. There must a balance among all these components as the change in any one will impact the other components.
