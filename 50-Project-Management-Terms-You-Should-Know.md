@@ -4,14 +4,9 @@ Every course has its own glossary, and hence project management is not an exempt
 1. WBS (Work Breakdown Structure)
 Work Breakdown Structure is one of the important project management terms. A work breakdown structure (WBS) is hierarchical that breaks down the work into manageable clods so that each level of WBS could be easily understood by the project team. Project team creates WBS by analyzing major deliverables and then dividing them into sub-deliverables. This dividing process is continued until it is assigned to a single person.  
 
-Do you know about communication methods in project management? If no, read the article – Communication methods and its importance in project management.
-
 2. Milestone
-A milestone is a scheduling process that describes the set of related deliverables. These are the significant points in time or an event that mark important moments during the project. This is a best practice for project managers to use a milestone in the project to celebrate something expressive being created. Milestone is one of the components of Gantt chart and you will be able to see them on the project schedules presented as a diamond. These are mainly used for
+A milestone is a scheduling process that describes the set of related deliverables. These are the significant points in time or an event that mark important moments during the project. This is a best practice for project managers to use a milestone in the project to celebrate something expressive being created. Milestone is one of the components of Gantt chart and you will be able to see them on the project schedules presented as a diamond. These are mainly used for Starting phase, Ending phase, Fixed dates on plan.
 
-Starting phase
-Ending phase
-Fixed dates on plan
 3. Stakeholder
 Stakeholders are very important in project management, thus stakeholder is one of the project management terms you should know. Stakeholders are the people engaged in and influenced by the project. Some of the stakeholders cover every section of the organization whether some have limited scope. Some of them are outsiders as government bodies. They must be informed about the necessary information. To deliver a product on the basis of customer’s demand is not enough for the success of a project. Projects must meet all the expectation of stakeholder.
 
