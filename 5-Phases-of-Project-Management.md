@@ -10,12 +10,14 @@ Determining these elements will take a project from start to finish. It provides
 ### Phase 1: Project Initiation
 This is the start of the project, and the goal of this phase is to define the project at a broad level. This phase usually begins with a business case or SMART Project Goals. 
 
-Important stakeholders will do their due diligence to help decide if the project is a “go.” If it is given the green light, a project charter which includes the project scope documentation that outlines the purpose and requirements of the project. It should include business needs, stakeholders, and the business case. 
+Important stakeholders will do their due diligence to help decide if the project is a “go.” If it is given the green light, a project charter which includes the project scope documentation that outlines the purpose and requirements of the project will signal the start of Phase 2 Project Planning. It should include business needs, stakeholders, and the business case. 
 
 ### Phase 2: Project Planning 
 This phase is key to successful project management and focuses on developing a roadmap that everyone will follow. 
 
-Scope Statement – A document that clearly defines the business need, benefits of the project, objectives, deliverables, and key milestones. A scope statement may change during the project, but it shouldn’t be done without the approval of the project manager and the sponsor.
+Project Charter – A document that clearly defines the business need, benefits of the project, objectives, deliverables, and key milestones. 
+
+Project Scope - A scope statement may change during the project, but it shouldn’t be done without the approval of the project manager and the sponsor.
 
 Work Breakdown Schedule (WBS) –This is a visual representation that breaks down the scope of the project into manageable sections for the team.
 
@@ -49,7 +51,7 @@ This is all about measuring project progression and performance and ensuring tha
 ### Phase 5 - Project Closure 
 This phase represents the completed project. Contractors hired to work specifically on the project are terminated at this time. Valuable team members are recognized. Some PMs even organize small work events for people who participated in the project to thank them for their efforts. Once a project is complete, a PM will often hold a meeting – sometimes referred to as a “post mortem” – to evaluate what went well in a project and identify project failures. This is especially helpful to understand lessons learned so that improvements can be made for future projects.
 
-Once the project is complete, PMs still have a few tasks to complete. They will need to create a project punchlist of things that didn’t get accomplished during the project and work with team members to complete them. Perform a final project budget and prepare a final project report. Finally, they will need to collect all project documents and deliverables and store them in a single place.
+Once the project is complete, PMs still have a few tasks to complete. They will need to create a project checklist of things that didn’t get accomplished during the project and work with team members to complete them. Perform a final project budget and prepare a final project report. Finally, they will need to collect all project documents and deliverables and store them in a single place.
  
 
 
